@@ -1,0 +1,19 @@
+LTspice 24.1.8 for Windows
+Circuit: E:\coding\LTspice\Schematic Files-20250613T062100Z-1-001\Schematic Files\APS_5T.net
+Start Time: Mon Jun 23 15:05:38 2025
+Options: ALLOW_AMBIGUOUS_MODELS
+solver = Normal
+Maximum thread count: 16
+tnom = 27
+temp = 27
+method = trap
+WARNING: Node n002 is floating.
+
+Direct Newton iteration for .op point succeeded.
+Total elapsed time: 15.195 seconds.
+
+Files loaded:
+E:\coding\LTspice\Schematic Files-20250613T062100Z-1-001\Schematic Files\APS_5T.net
+C:\Users\priti\AppData\Local\LTspice\lib\cmp\standard.mos
+C:\Users\priti\AppData\Local\LTspice\lib\cmp\65nm_bulk.txt
+
